@@ -10,7 +10,8 @@
       "description": "المفعّل التلقائي: يثبت أيقونة تفعيل كسر الحماية دون اتصال ويشغّل أدواتك بالترتيب | elnino-v1.0.7",
       "last_update": "2026-12-27",
       "version": "elnino-v1.0.7",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "e2bf2d21554ab9818f82f591a14d9a00dfec617a8d5b607fb51a48124e5afa94"
     },
     {
       "name": "kstuff (فك الحماية)",
@@ -21,7 +22,8 @@
       "description": "أداة فك الحماية لنظامك: تسمح بتشغيل الألعاب والحزم المعدلة | v0.1.6",
       "last_update": "2026-12-27",
       "version": "v0.1.6",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "8ea4b370d2fa510b9221ec75b04d9342892329c5ce56a488b4db97868fa0ae26"
     },
     {
       "name": "ShadowMountPlus (التركيب والتثبيت)",
@@ -32,7 +34,8 @@
       "description": "أداة التركيب: تثبت الألعاب والأدوات من المجلدات وتظهر أيقوناتها | 1.17beta13b",
       "last_update": "2026-12-23",
       "version": "1.17beta13b",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "749f2e086c0b8a26a5cdb265355f70b3127d7f9958fdd8dd19af11774acfbc6d"
     },
     {
       "name": "ps5upload (الرفع وإدارة الملفات)",
@@ -43,7 +46,8 @@
       "description": "أداة الرفع وإدارة الملفات من الهاتف أو الحاسوب | v14.0.14",
       "last_update": "2026-12-28",
       "version": "v14.0.14",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "20dbf6bd23e819fa27c8ce37941dd6bb8443be53fbcd311c973434f1de07f077"
     },
     {
       "name": "PatchDL (التحديثات الرسمية)",
@@ -54,7 +58,8 @@
       "description": "تحديثات رسمية لألعاب القرص والمتجر مع إمكان اختيار إصدار أقدم | v0.3.20",
       "last_update": "2026-12-28",
       "version": "v0.3.20",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "83b32fc8820f9b7aa3ac6d65ee063ea786360c1e72106b4ad985a2f8924554fb"
     },
     {
       "name": "ps5debug-NG (باب ذاكرة اللعبة)",
@@ -65,7 +70,8 @@
       "description": "باب الوصول لذاكرة اللعبة لقوائم التعديل والغش، يدوي فقط | 1.3.5",
       "last_update": "2026-12-27",
       "version": "1.3.5",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "2803fc4a8d6386b1a11feb361e38260853c07d62c5d896449359263ffd067d62"
     },
     {
       "name": "nexHEN (الغش والترقيع)",
@@ -76,7 +82,8 @@
       "description": "أداة الغش والترقيع، يدوي عند الحاجة | v1.50",
       "last_update": "2026-12-25",
       "version": "v1.50",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "e6cfe006cdab9be1a4c0bfab1ac7aeac632eaa085ae1512ab8e92cb5673f5c14"
     },
     {
       "name": "CheatRunner (مشغّل الغش)",
@@ -87,7 +94,8 @@
       "description": "مشغّل الغش: يفعّل ملفات الغش داخل الألعاب | v0.18.2",
       "last_update": "2026-12-27",
       "version": "v0.18.2",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "2fba15410942a5f96c71bf0d711da66cb7b952153612397897b35f71c0848cd2"
     },
     {
       "name": "ProsperoDrop (مدير التنزيل)",
@@ -98,7 +106,8 @@
       "description": "مدير تنزيل الألعاب وربط حساب التنزيل الخاص بك | v2.2.3",
       "last_update": "2026-12-27",
       "version": "v2.2.3",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "67bac9d2a69c4648d5bbea76564a6a85ca7bb075c0ae19e6b1421d36167174fd"
     },
     {
       "name": "GTAVIAR (تعريب اللعبة بالفصحى)",
@@ -109,7 +118,8 @@
       "description": "تعريب اللعبة بالفصحى نسخة الجهاز الاحترافي | 600",
       "last_update": "2026-12-25",
       "version": "600",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "5123d17a8471aadf705be674db887acd3a88293ed0729c52089312142c3262f6"
     },
     {
       "name": "map (قائمة تعديلات اللعبة)",
@@ -120,7 +130,8 @@
       "description": "map (GTA 6 mod menu) | 105",
       "last_update": "2026-12-25",
       "version": "105",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "f1a083add5e354ebc9dc8ee48ffc6bd16da05e406435aed43135008b8213e394"
     },
     {
       "name": "nanoDNS (حجب التحديثات)",
@@ -131,7 +142,8 @@
       "description": "nanoDNS | 0.4a",
       "last_update": "2026-12-24",
       "version": "0.4a",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "0d26a558f5c85b155180f1c6871c874d6286a52250ceaa4b766b7970e2de5cac"
     },
     {
       "name": "zftpd (نقل الملفات بالمتصفح)",
@@ -142,7 +154,9 @@
       "description": "نقل الملفات وإدارتها من المتصفح، يدوي على شبكتك فقط | v1.8.1",
       "last_update": "2026-12-26",
       "version": "v1.8.1",
-      "category": "Abu Omar"
+      "category": "Abu Omar",
+      "icon_key": "4d6224d3aadf7ab1f2bc1d1c991c3f714d6caeeb9c4fb7351d3a87d9cbac395a"
     }
-  ]
+  ],
+  "icons_url": "icons.json"
 }
