@@ -112,14 +112,14 @@
       "category": "Abu Omar"
     },
     {
-      "name": "OpenLeonidaMenu",
-      "filename": "OpenLeonidaMenu-v0.5.1-8bfd0b29-base.elf",
-      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.5.1/OpenLeonidaMenu-v0.5.1-8bfd0b29-base.elf",
-      "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases",
-      "source_direct": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.5.1/OpenLeonidaMenu-v0.5.1-8bfd0b29-base.elf",
-      "description": "قائمة تعديلات اللعبة، غير موثقة التجربة على نظامك بعد | v0.5.1",
-      "last_update": "2026-12-28",
-      "version": "v0.5.1",
+      "name": "map (GTA 6 mod menu)",
+      "filename": "map_1442_v2.elf",
+      "url": "https://github.com/re4re43/map/releases/download/105/map_1442_v2.elf",
+      "source": "https://github.com/re4re43/map/releases",
+      "source_direct": "https://github.com/re4re43/map/releases/download/105/map_1442_v2.elf",
+      "description": "map (GTA 6 mod menu) | 105",
+      "last_update": "2026-12-25",
+      "version": "105",
       "category": "Abu Omar"
     },
     {
