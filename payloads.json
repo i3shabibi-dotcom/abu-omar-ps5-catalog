@@ -90,6 +90,17 @@
       "category": "Abu Omar"
     },
     {
+      "name": "ProsperoDrop",
+      "filename": "ProsperoDrop-PS5-v2.2.3.elf",
+      "url": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.3/ProsperoDrop-PS5-v2.2.3.elf",
+      "source": "https://github.com/G8Faelz/ProsperoDrop/releases",
+      "source_direct": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.3/ProsperoDrop-PS5-v2.2.3.elf",
+      "description": "ProsperoDrop v2.2.3 - approved by Abu Omar, manual install only",
+      "last_update": "2026-12-27",
+      "version": "v2.2.3",
+      "category": "Abu Omar"
+    },
+    {
       "name": "zftpd (web)",
       "filename": "zftpd-ps5-zhttp-v1.8.1.bin",
       "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.bin",
