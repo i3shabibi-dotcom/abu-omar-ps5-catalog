@@ -123,6 +123,17 @@
       "category": "Abu Omar"
     },
     {
+      "name": "nanoDNS",
+      "filename": "nanodns.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "description": "nanoDNS | 0.4a",
+      "last_update": "2026-12-24",
+      "version": "0.4a",
+      "category": "Abu Omar"
+    },
+    {
       "name": "zftpd (web)",
       "filename": "zftpd-ps5-zhttp-v1.8.1.bin",
       "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.bin",
