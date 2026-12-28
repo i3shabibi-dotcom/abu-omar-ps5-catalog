@@ -26,6 +26,18 @@
       "icon_key": "f8d97d46057a2c7c13988b20ecd2e399959a8a22eb078788c9999c7226f59066"
     },
     {
+      "name": "kstuff-ng-p2k (فك الحماية السريع)",
+      "filename": "kstuff-ng-p2k-1.06.2.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "description": "فك الحماية السريع: تهيئة أسرع للحزم وإصلاحات سكون، يدوي للتجربة | v1.06-p2k.2",
+      "last_update": "2026-12-28",
+      "version": "v1.06-p2k.2",
+      "category": "Abu Omar",
+      "icon_key": "6a23c888b9b33c0de5099e92b3710e3dbe1cbce11e53918e025f88d33d75daf2"
+    },
+    {
       "name": "ShadowMountPlus (التركيب والتثبيت)",
       "filename": "shadowmountplus.elf",
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
