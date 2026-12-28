@@ -101,6 +101,28 @@
       "category": "Abu Omar"
     },
     {
+      "name": "GTAVIAR Fusha Pro",
+      "filename": "GTA_VI_AR14_PRO_Fusha.elf",
+      "url": "https://github.com/re4re43/GTAVIAR/releases/download/600/GTA_VI_AR14_PRO_Fusha.elf",
+      "source": "https://github.com/re4re43/GTAVIAR/releases",
+      "source_direct": "https://github.com/re4re43/GTAVIAR/releases/download/600/GTA_VI_AR14_PRO_Fusha.elf",
+      "description": "GTAVIAR Fusha Pro 600 - approved by Abu Omar, manual install only",
+      "last_update": "2026-12-25",
+      "version": "600",
+      "category": "Abu Omar"
+    },
+    {
+      "name": "OpenLeonidaMenu",
+      "filename": "OpenLeonidaMenu-v0.5.1-8bfd0b29-base.elf",
+      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.5.1/OpenLeonidaMenu-v0.5.1-8bfd0b29-base.elf",
+      "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases",
+      "source_direct": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.5.1/OpenLeonidaMenu-v0.5.1-8bfd0b29-base.elf",
+      "description": "OpenLeonidaMenu v0.5.1 - approved by Abu Omar, manual install only",
+      "last_update": "2026-12-28",
+      "version": "v0.5.1",
+      "category": "Abu Omar"
+    },
+    {
       "name": "zftpd (web)",
       "filename": "zftpd-ps5-zhttp-v1.8.1.bin",
       "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.bin",
