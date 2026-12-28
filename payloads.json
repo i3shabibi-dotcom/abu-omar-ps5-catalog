@@ -14,24 +14,24 @@
       "icon_key": "37bd48ccde4012932cf8b5483befdc8dca0e99a102acb4ec42456a00f6de4aa3"
     },
     {
-      "name": "kstuff (فك الحماية)",
+      "name": "kstuff (فك الحماية — احتياطية)",
       "filename": "kstuff.elf",
       "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
       "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
-      "description": "kstuff (فك الحماية) | v0.1.7",
+      "description": "فك الحماية الاحتياطية: خطك السابق المجرّب، للرجوع عند الحاجة | v0.1.7",
       "last_update": "2026-12-28",
       "version": "v0.1.7",
       "category": "Abu Omar",
       "icon_key": "f8d97d46057a2c7c13988b20ecd2e399959a8a22eb078788c9999c7226f59066"
     },
     {
-      "name": "kstuff-ng-p2k (فك الحماية السريع)",
+      "name": "kstuff-ng-p2k (فك الحماية الأساسية)",
       "filename": "kstuff-ng-p2k-1.06.2.elf",
       "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
       "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
-      "description": "kstuff-ng-p2k (فك الحماية السريع) | v1.06-p2k.2",
+      "description": "فك الحماية الأساسية المعتمدة: تهيئة أسرع للحزم وإصلاحات سكون | v1.06-p2k.2",
       "last_update": "2026-12-28",
       "version": "v1.06-p2k.2",
       "category": "Abu Omar",
