@@ -99,13 +99,13 @@
     },
     {
       "name": "09 - ProsperoDrop (مدير التنزيل)",
-      "filename": "ProsperoDrop-PS5-v2.2.4.elf",
-      "url": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.4/ProsperoDrop-PS5-v2.2.4.elf",
+      "filename": "ProsperoDrop-PS5-v2.2.5.elf",
+      "url": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.5/ProsperoDrop-PS5-v2.2.5.elf",
       "source": "https://github.com/G8Faelz/ProsperoDrop/releases",
-      "source_direct": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.4/ProsperoDrop-PS5-v2.2.4.elf",
-      "description": "ProsperoDrop (مدير التنزيل) | v2.2.4",
+      "source_direct": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.5/ProsperoDrop-PS5-v2.2.5.elf",
+      "description": "ProsperoDrop (مدير التنزيل) | v2.2.5",
       "last_update": "2026-12-28",
-      "version": "v2.2.4",
+      "version": "v2.2.5",
       "category": "Abu Omar",
       "icon_key": "a431f12a1b1f9af5bd3fdc573dcdb85f7d348c6cc5ea54fb382ea78b5cc88e7a"
     },
