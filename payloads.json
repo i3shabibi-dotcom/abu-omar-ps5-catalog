@@ -240,6 +240,18 @@
       "version": "v1.8.1",
       "category": "Abu Omar",
       "icon_key": "4ea48c998741bdd6e479d8dd5cde4cab6881fb591eb42d62d934cdb906f2554b"
+    },
+    {
+      "name": "21 - PS5-DB-Restore (استعادة الألعاب بعد إعادة الضبط — مراقبة)",
+      "filename": "ps5_db_restore.elf",
+      "url": "https://github.com/Maleficent-Fee-6131/ps5-db-restore/releases/download/v0.1.0/ps5_db_restore.elf",
+      "source": "https://github.com/Maleficent-Fee-6131/ps5-db-restore/releases",
+      "source_direct": "https://github.com/Maleficent-Fee-6131/ps5-db-restore/releases/download/v0.1.0/ps5_db_restore.elf",
+      "description": "استعادة أيقونات الألعاب بعد إعادة ضبط المصنع دون إعادة تحميلها | v0.1.0",
+      "last_update": "2026-12-30",
+      "version": "v0.1.0",
+      "category": "Abu Omar",
+      "icon_key": "ee63daf8c2c2217c7fc8b2cdfe157d739047cb98f134efff4d89d88ce2314749"
     }
   ],
   "icons_url": "icons.json"
