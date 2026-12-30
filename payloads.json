@@ -252,6 +252,30 @@
       "version": "v0.1.0",
       "category": "Abu Omar",
       "icon_key": "ee63daf8c2c2217c7fc8b2cdfe157d739047cb98f134efff4d89d88ce2314749"
+    },
+    {
+      "name": "22 - AIO-Activator (تفعيل الحساب دون اتصال)",
+      "filename": "AIO-Activator_v2.3.0.elf",
+      "url": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.3.0/AIO-Activator_v2.3.0.elf",
+      "source": "https://github.com/Epinorr/ps5-account-activator/releases",
+      "source_direct": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.3.0/AIO-Activator_v2.3.0.elf",
+      "description": "تفعيل الحساب وتسجيل الدخول الوهمي دون اتصال وتصدير الحفظ | v2.3.0",
+      "last_update": "2026-12-30",
+      "version": "v2.3.0",
+      "category": "Abu Omar",
+      "icon_key": "914603544df730eb91129216106522dd1fd09854cd29cd82082c8df7dcdae842"
+    },
+    {
+      "name": "23 - FPS Global (فتح إطارات الألعاب — مراقبة)",
+      "filename": "FPS-Global-v1.0.4.elf",
+      "url": "https://github.com/GustaDevPS5/fps-global-releases/releases/download/v1.0.4/FPS-Global-v1.0.4.elf",
+      "source": "https://github.com/GustaDevPS5/fps-global-releases/releases",
+      "source_direct": "https://github.com/GustaDevPS5/fps-global-releases/releases/download/v1.0.4/FPS-Global-v1.0.4.elf",
+      "description": "ترقيعات فتح الإطارات لألعاب كثيرة مع وضع أمان على نظامك | v1.0.4",
+      "last_update": "2026-12-30",
+      "version": "v1.0.4",
+      "category": "Abu Omar",
+      "icon_key": "e0d314cfb406000775d907e4e82e0ead7377916ead9706f2c8d520714cad75f8"
     }
   ],
   "icons_url": "icons.json"
