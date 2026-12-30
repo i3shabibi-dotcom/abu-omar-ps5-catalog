@@ -276,6 +276,18 @@
       "version": "v1.0.4",
       "category": "Abu Omar",
       "icon_key": "e0d314cfb406000775d907e4e82e0ead7377916ead9706f2c8d520714cad75f8"
+    },
+    {
+      "name": "24 - v0idFPS (رفع إطارات الألعاب إلى ٦٠ — مراقبة)",
+      "filename": "v0idFPS_v0.40.elf",
+      "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/download/0.40/v0idFPS_v0.40.elf",
+      "source": "https://github.com/v0idwalker-ai855/v0idFPS/releases",
+      "source_direct": "https://github.com/v0idwalker-ai855/v0idFPS/releases/download/0.40/v0idFPS_v0.40.elf",
+      "description": "مراقبة: أداة مبكرة ترفع حد ٣٠ إطاراً إلى ٦٠، مختبرة على 14.23 فقط وتقبل 14.42 دون اختبار، وتوليد الإطارات تجريبي قد يطفئ الجهاز | v0.40",
+      "last_update": "2026-12-30",
+      "version": "v0.40",
+      "category": "Abu Omar",
+      "icon_key": "6d9347a6371fd97ff373131b5543b44e7736162afbbde2600f020e00996b1034"
     }
   ],
   "icons_url": "icons.json"
