@@ -288,6 +288,18 @@
       "version": "v0.40",
       "category": "Abu Omar",
       "icon_key": "6d9347a6371fd97ff373131b5543b44e7736162afbbde2600f020e00996b1034"
+    },
+    {
+      "name": "25 - ps5-force-120hz (فرض ١٢٠ هرتز للألعاب — مراقبة)",
+      "filename": "120hz-force.elf",
+      "url": "https://github.com/dsancalm/ps5-force-120hz/releases/download/v2.2.0/120hz-force.elf",
+      "source": "https://github.com/dsancalm/ps5-force-120hz/releases",
+      "source_direct": "https://github.com/dsancalm/ps5-force-120hz/releases/download/v2.2.0/120hz-force.elf",
+      "description": "مراقبة: تفرض إخراج ١٢٠ هرتز في الألعاب، رفعت الحظر عن 14.00–14.42 لكنها مختبرة على 14.10 و13.60 فقط وغير مختبرة على 14.42 بعد | v2.2.0",
+      "last_update": "2026-12-31",
+      "version": "v2.2.0",
+      "category": "Abu Omar",
+      "icon_key": "44e824549cad7a1a8f4411c7d62d8014b73257c179c85921bcdc8b4e467c82ab"
     }
   ],
   "icons_url": "icons.json"
