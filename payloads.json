@@ -312,6 +312,18 @@
       "version": "v0.1.0",
       "category": "Abu Omar",
       "icon_key": "2eae07f59180d75ffc0cbdbafc76f181f277941f79c7120d0a2581380278ec66"
+    },
+    {
+      "name": "etaHEN",
+      "filename": "etaHEN-3.0B.elf",
+      "url": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+      "source": "https://github.com/etaHEN/etaHEN/releases/tag/3.0B",
+      "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+      "description": "مراقبة: صندوق أدوات تجريبي يدعم 14.42 ومجرب على جهاز واحد فقط بهذا النظام، وضع السكون خطر انهيار وفقدان بيانات فاستخدم الإغلاق الكامل، لا يدخل الإقلاع التلقائي ولا يحل محل nexHEN حتى يستقر | 3.0B",
+      "last_update": "2027-01-01",
+      "version": "3.0B",
+      "category": "Abu Omar",
+      "icon_key": "df904d195f14ad3cc91229f85bea3850c01b66881fb5af648c6f6b2f79d932e3"
     }
   ],
   "icons_url": "icons.json"
