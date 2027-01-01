@@ -351,6 +351,19 @@
       "version": "3.0B",
       "category": "Abu Omar",
       "icon_key": "df904d195f14ad3cc91229f85bea3850c01b66881fb5af648c6f6b2f79d932e3"
+    },
+    {
+      "name": "PKG-Manager",
+      "id": "pkg-manager",
+      "filename": "PKG-Manager_v1.5.2.elf",
+      "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
+      "source": "https://github.com/itsPLK/ps5-pkg-manager/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
+      "description": "تصفح وتثبيت ملفات الألعاب من ذاكرة خارجية أو قرص أو مشاركة شبكية | v1.5.2",
+      "last_update": "2026-12-28",
+      "version": "v1.5.2",
+      "category": "Abu Omar",
+      "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     }
   ],
   "icons_url": "icons.json"
