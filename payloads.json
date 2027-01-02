@@ -377,6 +377,19 @@
    "version": "v1.71.0",
    "category": "Abu Omar",
    "icon_key": "977096866caea543f75f9bbd494695903a5f820d41cd92230620b0e59295a6ea"
+  },
+  {
+   "name": "LiteHEN",
+   "id": "litehen",
+   "filename": "LiteHEN_1.17.elf",
+   "url": "https://github.com/Ial3x92/LiteHEN-NG/releases/download/1.17/LiteHEN.1.17.elf",
+   "source": "https://github.com/Ial3x92/LiteHEN-NG/releases",
+   "source_direct": "https://github.com/Ial3x92/LiteHEN-NG/releases/download/1.17/LiteHEN.1.17.elf",
+   "description": "صندوق أدوات مخفف، تصدير واستيراد التخزينات بذاكرة خارجية وغش وتحكم بالمروحة | 1.17",
+   "last_update": "2027-01-01",
+   "version": "1.17",
+   "category": "Abu Omar",
+   "icon_key": "b5f9578d7e971ad9402edfab8211ccebeb73c1175c07377d8077bcef57fe1376"
   }
  ],
  "icons_url": "icons.json"
